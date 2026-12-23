@@ -57,3 +57,12 @@ Search for `"theme":` near the top of the events data and change the text.
 - Editing on the page itself ("Edit calendar") only works inside Claude. Here, all changes are made in `index.html`.
 - "Download PDF" and "Add to Google Calendar" work for every visitor.
 - This repository is public, so anyone with the link can see the calendar.
+
+## Installing on a phone
+
+Open the site, then:
+
+- **Android (Chrome):** ⋮ menu → **Install app** (or **Add to Home screen**).
+- **iPhone (Safari):** Share button → **Add to Home Screen**.
+
+The app files are `manifest.webmanifest`, `sw.js` and the `icon-*.png` / `apple-touch-icon.png` images. The app always loads the latest version when online.
